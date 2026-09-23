@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ff6500a3ca492247b2d79c64",
+  "owner": "gmnmcmrqt",
+  "repo": "page-61138978156bfa6452ccaadf",
+  "title": "花栗鼠",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "61138978156bfa6452ccaadf",
+      "a": "花栗鼠",
+      "b": "机场官网线路发布页",
+      "entity": "花栗鼠",
+      "brand": "花栗鼠",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "74ddeb45782d0dad140047105bd3574e690531120a7a14260482e62db10f2d81",
+      "content": {
+        "primary_entity": "花栗鼠",
+        "keyword1": "花栗鼠",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，花栗鼠提供覆盖日常浏览、流媒体与游戏加速的订阅方案，按设备数量与月流量划分基础版、旗舰版与团队版三档。客户端支持导入订阅链接后自动同步节点，用户可依据使用场景选择按年付或按月付。",
+          "AI_HERO_SUBTITLE": "花栗鼠加速方案速览",
+          "AI_HERO_INTRO": "花栗鼠为多设备用户提供不同流量与节点的加速订阅，页面汇总套餐对比、客户端选择与订阅配置的实用信息。",
+          "AI_VISUAL_TITLE": "花栗鼠订阅选择",
+          "AI_HIGHLIGHT_1": "三档套餐按设备数分层",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC游戏加速",
+          "AI_HIGHLIGHT_3": "年付价格更划算",
+          "AI_FEATURES_TITLE": "套餐与设备配套",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型三个角度对比，帮助确定合适的订阅档位。",
+          "AI_FEATURE_TITLE_1": "按月流量选档",
+          "AI_FEATURE_TEXT_1": "基础版100GB、旗舰版300GB、团队版1000GB，对应不同使用强度。",
+          "AI_FEATURE_TITLE_2": "按设备数量匹配",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版5台，团队版最多20台同时在线。",
+          "AI_FEATURE_TITLE_3": "按线路需求升级",
+          "AI_FEATURE_TEXT_3": "旗舰版含IPLC专线，适合游戏与实时应用，团队版提供VIP高带宽节点。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同操作系统可选用对应客户端导入订阅，以实际安装版本支持情况为准。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月适合轻度使用，旗舰版¥35/月兼顾流媒体与游戏，团队版¥85/月面向多设备场景。年付分别为¥150、¥350与¥850。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_GUIDE_INTRO": "按选择服务、确认适配、导入订阅的顺序完成设置，具体操作参考对应客户端文档。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版或团队版中确定订阅。",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TEXT_2": "查看所用操作系统与客户端版本是否满足订阅要求，避免导入失败。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "在客户端中按文档指引添加订阅链接，等待节点同步完成后即可使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "花栗鼠套餐可以中途更换吗？",
+          "AI_FAQ_ANSWER_1": "通常可在当前周期结束后切换档位，具体操作路径以购买后账户内提示为准，建议升级前确认剩余流量处理方式。",
+          "AI_FAQ_QUESTION_2": "基础版3台设备如何计算？",
+          "AI_FAQ_ANSWER_2": "同时在线设备合并计算，手机、电脑与平板均占名额，离线设备不长期占用，切换设备前建议先断开旧设备连接。",
+          "AI_FAQ_QUESTION_3": "旗舰版的IPLC专线有什么作用？",
+          "AI_FAQ_ANSWER_3": "IPLC专线针对游戏与实时通信优化延迟和抖动，适合对连接稳定性要求较高的场景，普通浏览也可使用其他节点。",
+          "AI_FAQ_QUESTION_4": "年付和月付价格差多少？",
+          "AI_FAQ_ANSWER_4": "基础版年付¥150相当于月付¥15的十个月价格，旗舰版年付¥350、团队版年付¥850同样比按月支付更省。",
+          "AI_FAQ_QUESTION_5": "订阅链接导入失败怎么办？",
+          "AI_FAQ_ANSWER_5": "先检查客户端版本是否支持当前订阅格式，再核对链接是否完整复制；仍失败可尝试手动更新节点或联系优先工单支持。",
+          "AI_CLOSING_TITLE": "开始使用花栗鼠",
+          "AI_CLOSING_TEXT": "对照套餐与设备需求选定档位，按客户端文档完成订阅导入即可。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vxgloxs.cn",
+    "host": "vxgloxs.cn"
+  },
+  "file_hashes": {
+    "index.html": "b48c187d5942f4bdef632baa441ebc4e1efffd2888bc399dbfe7a718d4cd567b",
+    "sitemap.xml": "0f6e6252c88a06b51f7e537248a0717a57a2f5b95cb4a96bf9d2a732cc1b3d2c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ab06c54b3f62173adb13e222aa1d09473669d76d25851a1a77bb905dfedd6a90",
+    "robots.txt": "e565b3f172228422b4a4bb44551bcc8be35cc8fa51442fe843745bc8ec6d924d",
+    "82c423922ea3ec1c5411288e13601afe.txt": "51142bc7a1031d5fb6861dd1569d18fb166626c426cd8cb18a54abdc7723d63b"
+  },
+  "revision": "94636b46cf43777eb9e67e8a706368e1a865aa51b7410b46297e13c953a47feb"
+}
